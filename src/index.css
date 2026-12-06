@@ -1,0 +1,138 @@
+@import "tailwindcss";
+@import "./styles/tokens.css";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-hand: "Caveat", cursive;
+}
+
+@layer base {
+  html {
+    background-color: #ffffff;
+    color: #111111;
+    font-family: var(--font-sans);
+    overflow-x: clip;
+  }
+
+  html.lenis,
+  html.lenis body {
+    height: auto;
+  }
+
+  .lenis.lenis-smooth {
+    scroll-behavior: auto !important;
+  }
+
+  .lenis.lenis-smooth [data-lenis-prevent] {
+    overscroll-behavior: contain;
+  }
+
+  body {
+    background-color: #ffffff;
+    color: #111111;
+    overflow-x: clip;
+    min-height: 100vh;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    letter-spacing: -0.035em;
+  }
+
+  :focus-visible {
+    outline: 2px solid #2557ff;
+    outline-offset: 3px;
+  }
+}
+
+/* Signature DeckerJ-style tactile pill with thick 2px ink border + hard offset shadow */
+@layer components {
+  .dj-pill {
+    background-color: #ffffff;
+    border: 2px solid #111111;
+    box-shadow: 0 3px 0 #111111;
+    transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.2s ease, background-color 0.2s ease;
+  }
+
+  .dj-pill:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 0 #111111;
+  }
+
+  .dj-pill:active {
+    transform: translateY(1px);
+    box-shadow: 0 1px 0 #111111;
+  }
+
+  .dj-card {
+    background-color: #ffffff;
+    border: 1.5px solid rgba(17, 17, 17, 0.1);
+    box-shadow: 0 10px 30px rgba(17, 17, 17, 0.04);
+    transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease, border-color 0.3s ease;
+  }
+
+  .dj-card:hover {
+    border-color: rgba(17, 17, 17, 0.22);
+    box-shadow: 0 22px 50px rgba(17, 17, 17, 0.08);
+  }
+
+  .dj-sticky-note {
+    background-color: #ffffff;
+    border: 1.5px solid rgba(17, 17, 17, 0.14);
+    box-shadow: 0 12px 28px rgba(17, 17, 17, 0.07);
+  }
+}
+
+/* Portrait bottom-fade mask so monochrome cutout melts into white studio canvas */
+.dj-portrait-fade {
+  -webkit-mask-image: linear-gradient(to bottom, black 72%, transparent 100%);
+  mask-image: linear-gradient(to bottom, black 72%, transparent 100%);
+}
+
+.ud-word-mask {
+  overflow: hidden;
+  display: inline-block;
+  vertical-align: top;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #ffffff;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d4d4d8;
+  border-radius: 9999px;
+  border: 2px solid #ffffff;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2557ff;
+}
+
+/* Desktop custom cursor */
+@media (pointer: fine) {
+  body.ud-custom-cursor-active,
+  body.ud-custom-cursor-active * {
+    cursor: none !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

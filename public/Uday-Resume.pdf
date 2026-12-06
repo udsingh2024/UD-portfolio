@@ -1,0 +1,205 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 4 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 7 0 R /F2 8 0 R >> >> >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 7 0 R /F2 8 0 R >> >> >>
+endobj
+5 0 obj
+<< /Length 4467 >>
+stream
+BT
+/F2 20 Tf
+1 0 0 1 42 762 Tm
+(UDAY) Tj
+/F2 10.5 Tf
+1 0 0 1 42 742 Tm
+(Full Stack Engineer  |  Software Engineer) Tj
+/F1 9 Tf
+1 0 0 1 42 728 Tm
+(+91 8868081000  |  udccnt@gmail.com) Tj
+/F1 8.5 Tf
+1 0 0 1 42 716 Tm
+(GitHub: https://github.com/udsingh2024  |  LeetCode: https://leetcode.com/u/udsingh/) Tj
+/F1 8.5 Tf
+1 0 0 1 42 705 Tm
+(LinkedIn: https://www.linkedin.com/in/uday-singh-440ba5394/) Tj
+/F2 11 Tf
+1 0 0 1 42 687 Tm
+(PROFESSIONAL SUMMARY) Tj
+/F1 9 Tf
+1 0 0 1 42 673 Tm
+(Results-driven Computer Science Engineering student \(B.Tech, 2027\) experienced in architecting and shipping) Tj
+/F1 9 Tf
+1 0 0 1 42 662 Tm
+(full-stack MERN applications, leading projects end-to-end from system design to deployment. Backed by a) Tj
+/F1 9 Tf
+1 0 0 1 42 651 Tm
+(1st-place Ideathon win, a 2nd-place finish in zonal-level basketball, 3 national hackathons, and an IBM) Tj
+/F1 9 Tf
+1 0 0 1 42 640 Tm
+(virtual internship. Seeking a software engineering internship to contribute to production-grade systems at scale.) Tj
+/F2 11 Tf
+1 0 0 1 42 622 Tm
+(TECHNICAL SKILLS) Tj
+/F1 9 Tf
+1 0 0 1 42 608 Tm
+(Languages: JavaScript \(ES6+\), Java, Python, C, TypeScript \(learning\)) Tj
+/F1 9 Tf
+1 0 0 1 42 596.5 Tm
+(Backend: Node.js, Express.js, REST API Design, JWT Auth) Tj
+/F1 9 Tf
+1 0 0 1 42 585 Tm
+(Frontend: React.js, Next.js, HTML5, CSS3, Tailwind CSS, GSAP, Responsive Design) Tj
+/F1 9 Tf
+1 0 0 1 42 573.5 Tm
+(Database: MongoDB, Mongoose ODM, NoSQL Schema Design, MySQL) Tj
+/F1 9 Tf
+1 0 0 1 42 562 Tm
+(DevOps & Tools: Git, GitHub, Docker, VS Code, IntelliJ IDEA, Postman) Tj
+/F1 9 Tf
+1 0 0 1 42 550.5 Tm
+(Soft Skills: System Design Thinking, Leadership, Agile Collaboration, Technical Communication) Tj
+/F2 11 Tf
+1 0 0 1 42 532.5 Tm
+(PROJECTS) Tj
+/F2 9.5 Tf
+1 0 0 1 42 518.5 Tm
+(XpertAdviceHub - Role-Based Service Marketplace | Personal Project 2025 | MERN Stack \(Working\)) Tj
+/F1 8.8 Tf
+1 0 0 1 42 506.5 Tm
+(- Architected a multi-role MERN app \(Customer, Expert, Admin, Super Admin\) with JWT auth & protected routes.) Tj
+/F1 8.8 Tf
+1 0 0 1 42 495.5 Tm
+(- Designed a MongoDB schema with nested references across user, service and transaction collections.) Tj
+/F1 8.8 Tf
+1 0 0 1 42 484.5 Tm
+(- Built 20+ RESTful endpoints in Express.js with sub-200ms average response time via query optimization & caching.) Tj
+/F2 9.5 Tf
+1 0 0 1 42 470.5 Tm
+(EcoIntellect - AI Waste Management System | Personal Project 2025 | MERN + Python) Tj
+/F1 8.8 Tf
+1 0 0 1 42 458.5 Tm
+(- Integrated a Python ML classifier with a Node.js backend via REST API to categorize waste \(~85% accuracy\).) Tj
+/F1 8.8 Tf
+1 0 0 1 42 447.5 Tm
+(- Deployed a React.js interface for image upload with instant AI-powered waste disposal recommendations.) Tj
+/F2 9.5 Tf
+1 0 0 1 42 433.5 Tm
+(Virtual Assistant Web App | Personal Project 2024 | MERN Stack) Tj
+/F1 8.8 Tf
+1 0 0 1 42 421.5 Tm
+(- Built a voice-and-text AI assistant with natural language parsing using Web Speech API and a Node.js NLP layer.) Tj
+/F2 9.5 Tf
+1 0 0 1 42 407.5 Tm
+(Animated Portfolio Website | Personal Project 2024 | React.js + GSAP + Tailwind) Tj
+/F1 8.8 Tf
+1 0 0 1 42 395.5 Tm
+(- Built an animation-rich portfolio with GSAP scroll-triggered animations, Tailwind CSS, lazy loading & code splitting.) Tj
+/F2 9.5 Tf
+1 0 0 1 42 381.5 Tm
+(Spotify Backend Clone | Personal Project 2024 | Node.js + Express) Tj
+/F1 8.8 Tf
+1 0 0 1 42 369.5 Tm
+(- Implemented Spotify-like API routes: user auth, song upload, playlist CRUD and streaming endpoint simulation.) Tj
+/F2 11 Tf
+1 0 0 1 42 351.5 Tm
+(EXPERIENCE) Tj
+/F2 9.5 Tf
+1 0 0 1 42 337.5 Tm
+(Virtual Intern - Web, Mobile Development & Marketing | IBM SkillsBuild \(Jun - Aug 2026 | Remote\)) Tj
+/F1 8.8 Tf
+1 0 0 1 42 325.5 Tm
+(- Completed IBM-certified virtual internship \(PBELWMM321IN\) covering web/mobile dev & digital marketing.) Tj
+/F2 9.5 Tf
+1 0 0 1 42 312.5 Tm
+(Tech Event Coordinator - Hi-Tech 2026 | MIT Moradabad \(2026 | Leadership\)) Tj
+/F1 8.8 Tf
+1 0 0 1 42 300.5 Tm
+(- Coordinated logistics and technical operations for the college tech fest, managing teams and vendors.) Tj
+/F2 11 Tf
+1 0 0 1 42 282.5 Tm
+(EDUCATION) Tj
+/F2 9.2 Tf
+1 0 0 1 42 268.5 Tm
+(B.Tech, Computer Science Engineering | MIT Moradabad \(AKTU\) | 2023 - 2027) Tj
+/F1 9 Tf
+1 0 0 1 42 257 Tm
+(Percentage: 74.44% \(1st Year\)  |  76.35% \(2nd Year\)  |  78.41% \(3rd Year\)) Tj
+/F1 9 Tf
+1 0 0 1 42 245 Tm
+(Higher Secondary \(CBSE\) - SVM Sambhal: 84% \(2022\)  |  Secondary \(CBSE\) - SVM Sambhal: 82% \(2020\)) Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Length 1633 >>
+stream
+BT
+/F2 11 Tf
+1 0 0 1 42 762 Tm
+(ACHIEVEMENTS & CERTIFICATIONS) Tj
+/F1 9.2 Tf
+1 0 0 1 42 746 Tm
+(- 1st Place - Ideathon 2026 \(MIT Moradabad\): Smart Traffic Innovation.) Tj
+/F1 9.2 Tf
+1 0 0 1 42 733 Tm
+(- 2nd Place \(Silver\) - Basketball \(Men\), Dr. A.P.J. Abdul Kalam Sports Fest 2026-27, Zonal Level) Tj
+/F1 9.2 Tf
+1 0 0 1 42 721.5 Tm
+(  \(SRMS CET, Bareilly; Nov 20-21, 2026\): represented MIT Moradabad in the men's team event.) Tj
+/F1 9.2 Tf
+1 0 0 1 42 708.5 Tm
+(- Hyperspace Innovation Hackathon \(IPEC, Feb 7-8, 2026\): team Agrim-path; Space Tech, Drone Tech & AI tracks.) Tj
+/F1 9.2 Tf
+1 0 0 1 42 695.5 Tm
+(- HackNation 2.0 \(Shivalik University, Dehradun, Oct 7-8, 2026\): national 30-hour hackathon; team Zeus \(ACM-HACK-107\).) Tj
+/F1 9.2 Tf
+1 0 0 1 42 682.5 Tm
+(- Hackathon 4.0 \(SRMS CET, Bareilly, Apr 2-4, 2026\): 36-hour hackathon, Tech Solutions for Advancing SDGs \(IIC MoE\).) Tj
+/F1 9.2 Tf
+1 0 0 1 42 669.5 Tm
+(- NASSCOM FutureSkills Prime - Exploratory Data Analysis \(Jul 23, 2026\): Gold, 87%; Cert ID FSP/2026/7/10337280.) Tj
+/F1 9.2 Tf
+1 0 0 1 42 656.5 Tm
+(- IBM SkillsBuild - Virtual Internship \(Aug 29, 2026\): PBELWMM321IN, issued by IBMMooc.) Tj
+/F1 9.2 Tf
+1 0 0 1 42 643.5 Tm
+(- Cisco Networking Academy - JavaScript Essentials 2 \(Oct 21, 2024\): OOP, async programming, algorithmic thinking.) Tj
+/F1 9.2 Tf
+1 0 0 1 42 630.5 Tm
+(- NPTEL Machine Learning \(IIT Madras\): 70%; supervised learning, regression, classification.) Tj
+/F1 9.2 Tf
+1 0 0 1 42 617.5 Tm
+(- DSA: active LeetCode profile \(https://leetcode.com/u/udsingh/\) - Java problems across arrays, strings, hashmaps, linked lists.) Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000257 00000 n 
+0000000393 00000 n 
+0000004911 00000 n 
+0000006595 00000 n 
+0000006665 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+6740
+%%EOF

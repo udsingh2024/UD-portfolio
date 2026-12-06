@@ -1,0 +1,17 @@
+:root {
+  --ud-bg-primary: #ffffff;
+  --ud-bg-secondary: #f4f5f7;
+  --ud-bg-warm: #f7f7f4;
+  --ud-surface: #ffffff;
+  --ud-ink-primary: #111111;
+  --ud-ink-secondary: #76767a;
+  --ud-ink-muted: #98989e;
+
+  --ud-accent-blue: #2557ff;
+  --ud-accent-pink: #ff3b9a;
+  --ud-accent-lime: #9cee2e;
+  --ud-accent-orange: #ff6b35;
+  --ud-accent-violet: #7c5cff;
+
+  --ud-border-subtle: rgba(17, 17, 17, 0.08);
+}
