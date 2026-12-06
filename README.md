@@ -1,32 +1,45 @@
-# React + TypeScript + Vite
+# Uday Singh: Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+**Live:** https://ud-portfolio-sigma.vercel.app
 
-Currently, two official plugins are available:
+My personal portfolio, built with React and TypeScript. It has an interactive 3D hero, smooth scrolling, scroll-triggered animations and case studies for my main projects.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-000000?logo=threedotjs&logoColor=white) ![GSAP](https://img.shields.io/badge/GSAP-88CE02?logo=greensock&logoColor=black) ![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white)
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Interactive 3D canvas with React Three Fiber and Drei
+- GSAP animations, Lenis smooth scroll, magnetic buttons and a custom cursor
+- Sections: Hero, About, Capabilities bento grid, Skills, Selected projects with case-study modals, Journey timeline, Process, Contact
+- Content kept in typed data files (`src/data/*.ts`), so updating projects or skills needs no component changes
+- Preloader, scroll progress bar, active-section tracking and a 404 page
+- Downloadable resume
 
-## Expanding the Oxlint configuration
+## Tech stack
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
+React · TypeScript · Vite · Tailwind CSS · Three.js (React Three Fiber, Drei) · GSAP · Lenis · Lucide icons · Oxlint · Vercel
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+## Project structure
+
+```
+src/
+├── components/   # Navbar, CustomCursor, Preloader, 3D canvas, case-study modal
+├── data/         # projects, skills, journey, site config
+├── hooks/        # useActiveSection, useMediaQuery
+├── lib/motion/   # Lenis scroll, magnetic effect
+├── sections/     # Hero, About, Skills, Projects, Journey, Contact
+└── styles/
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Run locally
+
+```bash
+git clone https://github.com/udsingh2024/UD-portfolio.git
+cd UD-portfolio
+npm install
+npm run dev
+```
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/uday-singh-dev/) · [GitHub](https://github.com/udsingh2024) · [LeetCode](https://leetcode.com/u/udsingh/)
