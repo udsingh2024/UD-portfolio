@@ -4,6 +4,7 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { ArrowUpRight } from 'lucide-react';
 import { ProjectCaseStudyModal } from '../components/ProjectCaseStudyModal';
 import { ProjectShowcaseVisual } from '../components/ProjectShowcaseVisual';
+import { TiltCard } from '../components/TiltCard';
 import { projectsData, type ProjectItem } from '../data/projects';
 import { useReducedMotionPref } from '../hooks/useMediaQuery';
 
@@ -55,7 +56,7 @@ export function SelectedProjects() {
           </div>
 
           <p className="max-w-sm text-sm sm:text-base text-[#6E6E73]">
-            Things I&apos;ve built — full-stack apps, AI classifiers &amp; interactive builds. Click any showcase for the full case study.
+            Things I&apos;ve built — live full-stack products, APIs &amp; interactive builds. Click any showcase for the full case study.
           </p>
         </div>
 
@@ -63,14 +64,14 @@ export function SelectedProjects() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
           {projectsData.map((project, idx) => {
             const colSpan =
-              idx === 0 || idx === 3
+              idx === 0 || idx === 1 || idx === 4
                 ? 'lg:col-span-12'
-                : idx === 1
-                ? 'lg:col-span-7'
                 : idx === 2
+                ? 'lg:col-span-7'
+                : idx === 3
                 ? 'lg:col-span-5'
                 : 'lg:col-span-6';
-            const isWide = idx === 0 || idx === 3;
+            const isWide = idx === 0 || idx === 1 || idx === 4;
 
             return (
               <article
@@ -86,9 +87,9 @@ export function SelectedProjects() {
                   }
                 >
                   <div className={isWide ? 'lg:col-span-6' : ''}>
-                    <div className="transition-transform duration-500 ease-out group-hover:scale-[1.015]">
+                    <TiltCard>
                       <ProjectShowcaseVisual project={project} />
-                    </div>
+                    </TiltCard>
                   </div>
 
                   <div
@@ -136,6 +137,18 @@ export function SelectedProjects() {
                           {project.year}
                         </span>
 
+                        <div className="flex items-center gap-2">
+                        {project.liveUrl && (
+                          <a
+                            href={project.liveUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="dj-pill inline-flex items-center gap-1.5 rounded-full px-4 py-2 text-xs font-semibold text-[#111111] hover:bg-[#9CEE2E]"
+                          >
+                            <span>Live</span>
+                            <ArrowUpRight className="h-3.5 w-3.5" />
+                          </a>
+                        )}
                         <button
                           type="button"
                           onClick={() => setSelectedProject(project)}
@@ -144,6 +157,7 @@ export function SelectedProjects() {
                           <span>View Case Study</span>
                           <ArrowUpRight className="h-3.5 w-3.5" />
                         </button>
+                        </div>
                       </div>
                     </div>
                   </div>

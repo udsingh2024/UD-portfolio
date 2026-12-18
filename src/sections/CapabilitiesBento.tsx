@@ -24,7 +24,7 @@ export function CapabilitiesBento() {
             <div className="grid grid-cols-3 gap-3 my-2">
               {[
                 { title: 'Auth', sub: 'JWT Roles', bg: 'bg-[#F4F5F7]' },
-                { title: '20+ APIs', sub: '<200ms', bg: 'bg-[#2557FF] text-white' },
+                { title: 'Razorpay', sub: 'Escrow', bg: 'bg-[#2557FF] text-white' },
                 { title: 'MongoDB', sub: 'Mongoose', bg: 'bg-[#9CEE2E]' },
               ].map((tile) => (
                 <div
@@ -45,7 +45,7 @@ export function CapabilitiesBento() {
                   Full-stack MERN systems.
                 </h3>
                 <p className="text-sm text-[#6E6E73]">
-                  React UIs, Express APIs, MongoDB schemas &amp; Socket.io built end-to-end.
+                  React UIs, Express APIs, MongoDB schemas, payments &amp; Socket.IO built end-to-end.
                 </p>
               </div>
               <span className="font-mono text-xs text-[#98989E]">01</span>
@@ -116,25 +116,25 @@ export function CapabilitiesBento() {
             </div>
           </article>
 
-          {/* Card 03: Applied AI & ML */}
+          {/* Card 03: Testing & DevOps */}
           <article className="dj-card rounded-[28px] p-6 sm:p-8 flex flex-col justify-between gap-6">
             <div className="flex items-center justify-between">
               <span className="dj-pill rounded-full px-3.5 py-1 font-mono text-[11px] font-semibold text-[#111111]">
-                Python · ML · NLP
+                TypeScript · Tests · CI/CD
               </span>
             </div>
 
             <div className="rounded-2xl bg-[#F4F5F7] border border-[#111111]/8 p-4 space-y-2.5 font-mono text-xs">
               <div className="flex items-center justify-between">
-                <span className="text-[#6E6E73]">EcoIntellect Classifier</span>
+                <span className="text-[#6E6E73]">vitest · supertest · playwright</span>
                 <span className="rounded-full bg-[#9CEE2E] px-2.5 py-0.5 text-[11px] font-bold text-[#111111]">
-                  ~85% acc
+                  passing
                 </span>
               </div>
               <div className="flex items-center justify-between">
-                <span className="text-[#6E6E73]">Virtual Assistant</span>
+                <span className="text-[#6E6E73]">docker build → GitHub Actions</span>
                 <span className="rounded-full bg-white border border-[#111111]/12 px-2.5 py-0.5 text-[11px] text-[#111111]">
-                  Web Speech + NLP
+                  deployed on Vercel
                 </span>
               </div>
             </div>
@@ -142,10 +142,10 @@ export function CapabilitiesBento() {
             <div className="flex items-end justify-between gap-4">
               <div className="space-y-1">
                 <h3 className="font-display text-lg font-extrabold text-[#111111]">
-                  Applied AI &amp; ML pipelines.
+                  Tested, containerized, shipped.
                 </h3>
                 <p className="text-sm text-[#6E6E73]">
-                  Connecting Python classifiers and browser speech interfaces to Node.js APIs.
+                  Typed code, automated tests, Docker images and CI pipelines, as in ShopSphere.
                 </p>
               </div>
               <span className="font-mono text-xs text-[#98989E]">03</span>
@@ -163,7 +163,7 @@ export function CapabilitiesBento() {
             <div className="rounded-2xl bg-[#111111] text-white p-4 font-mono text-xs space-y-1.5">
               <p className="text-[#9CEE2E]">// Active LeetCode (@udsingh)</p>
               <p className="text-white/85">Arrays · Strings · HashMaps · LinkedLists</p>
-              <p className="text-white/60">NPTEL ML (70%) · NASSCOM EDA Gold (87%)</p>
+              <p className="text-white/60">NPTEL ML (80%, Elite) · NASSCOM EDA Gold (87%)</p>
             </div>
 
             <div className="flex items-end justify-between gap-4">

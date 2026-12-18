@@ -54,8 +54,8 @@ export const journeyMilestones: JourneyMilestone[] = [
     title: 'IBM SkillsBuild Virtual Intern — Web, Mobile Dev & Marketing',
     organization: 'IBM SkillsBuild (via IBMMOOC / FSP) · Remote',
     summary:
-      'Completed an IBM-certified virtual internship covering full-cycle web and mobile development and digital marketing.',
-    highlights: ['Issued Aug 29, 2026', 'Cert ID: PBELWMM321IN', 'Remote'],
+      'Built ShopSphere, a MERN + TypeScript e-commerce platform, as the internship project, covering full-cycle web development from design to deployment.',
+    highlights: ['Built ShopSphere', 'Cert ID: PBELWMM321IN', 'Remote'],
     accent: '#1F4BFF',
   },
   {
@@ -106,7 +106,7 @@ export const journeyMilestones: JourneyMilestone[] = [
     title: 'Hackathon 4.0 — 36-Hour SDG Build',
     organization: 'SRMS CET, Bareilly · Organized by IIC (MoE)',
     summary:
-      'Built and pitched solutions aligned with "Tech Solutions for Advancing SDGs" during a 36-hour engineering sprint.',
+      'Built EcoIntellect, a smart waste management system, with my team for the "Tech Solutions for Advancing SDGs" theme in a 36-hour sprint.',
     highlights: ['36-Hour Hackathon', 'Advancing SDGs', 'IIC (MoE)'],
     accent: '#FF4D8D',
   },
@@ -119,8 +119,8 @@ export const journeyMilestones: JourneyMilestone[] = [
     title: 'Hyperspace Innovation Hackathon — Team Agrim-path',
     organization: 'IPEC',
     summary:
-      'Participated across Space Tech, Drone Tech, and AI innovation tracks as part of Team Agrim-path.',
-    highlights: ['Team Agrim-path', 'Space Tech, Drone Tech & AI'],
+      'Competed in the innovation hackathon’s Space Tech and Drone Tech tracks as part of Team Agrim-path.',
+    highlights: ['Team Agrim-path', 'Space Tech & Drone Tech'],
     accent: '#7C5CFF',
   },
   {
@@ -129,11 +129,11 @@ export const journeyMilestones: JourneyMilestone[] = [
     dateLabel: '2025',
     category: 'project',
     categoryLabel: 'Project Milestones',
-    title: 'XpertAdviceHub (Major Project) & EcoIntellect (SRMS Hackathon)',
-    organization: 'Full-Stack MERN & Python ML Builds',
+    title: 'Started XpertAdviceHub — Final Year Project',
+    organization: 'Full-Stack MERN Marketplace',
     summary:
-      'Architected XpertAdviceHub (20+ Express REST endpoints, sub-200ms avg response, multi-role JWT auth) and EcoIntellect (~85% Python ML waste image classifier + Node.js API).',
-    highlights: ['Major Project', 'SRMS Hackathon', '~85% ML Accuracy'],
+      'Began building XpertAdviceHub: four role dashboards with JWT auth, lead bidding, Razorpay escrow and real-time chat. Now live.',
+    highlights: ['Final Year Project', 'Razorpay Escrow', 'Live on Vercel'],
     accent: '#1F4BFF',
   },
   {
@@ -145,8 +145,8 @@ export const journeyMilestones: JourneyMilestone[] = [
     title: 'Cisco JavaScript Essentials 2 & NPTEL Machine Learning',
     organization: 'Cisco Networking Academy · IIT Madras (NPTEL)',
     summary:
-      'Completed JavaScript Essentials 2 (OOP, async programming, algorithmic thinking) and NPTEL Machine Learning from IIT Madras (70% score).',
-    highlights: ['Cisco JS Essentials 2', 'NPTEL ML · 70% Score'],
+      'Completed JavaScript Essentials 2 (OOP, async programming, algorithmic thinking) and NPTEL Machine Learning from IIT Madras (80%, Elite).',
+    highlights: ['Cisco JS Essentials 2', 'NPTEL ML · 80% Elite'],
     accent: '#C8F169',
   },
   {

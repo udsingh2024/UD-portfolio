@@ -1,11 +1,14 @@
-import { useEffect, useRef } from 'react';
+import { Suspense, lazy, useEffect, useRef, useState } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { ArrowDownRight, Download } from 'lucide-react';
 import { SocialLinks } from '../components/SocialLinks';
 import { mediaRegistry } from '../data/media';
 import { siteConfig } from '../data/siteConfig';
-import { useReducedMotionPref } from '../hooks/useMediaQuery';
+import { useMediaQuery, useReducedMotionPref } from '../hooks/useMediaQuery';
+import { isWebGLAvailable } from '../lib/webgl';
+
+const Hero3DScene = lazy(() => import('../components/Hero3DScene'));
 import { scrollToTarget } from '../lib/motion/lenisScroll';
 import { applyMagneticMove, resetMagneticMove } from '../lib/motion/magnetic';
 
@@ -20,9 +23,9 @@ const FLOATING_CODE_SNIPPETS = [
   { text: 'npm run ship', className: 'top-[40%] left-[12%] sm:left-[18%] rotate-2' },
   { text: 'git push', className: 'top-[51%] left-[18%] sm:left-[24%] -rotate-3' },
   { text: '8px', className: 'top-[45%] left-[4%] sm:left-[6%] rotate-3' },
-  { text: '+85% ML', className: 'top-[33%] right-[12%] sm:right-[15%] rotate-6' },
+  { text: 'Razorpay ✓', className: 'top-[33%] right-[12%] sm:right-[15%] rotate-6' },
   { text: 'SELECT *', className: 'top-[44%] right-[8%] sm:right-[11%] -rotate-3' },
-  { text: '20+ routes', className: 'top-[52%] right-[16%] sm:right-[21%] rotate-2' },
+  { text: 'io.emit()', className: 'top-[52%] right-[16%] sm:right-[21%] rotate-2' },
   { text: '{ }', className: 'bottom-[12%] right-[18%] sm:right-[24%] -rotate-6' },
 ];
 
@@ -31,6 +34,8 @@ export function Hero({ preloaderDone }: HeroProps) {
   const portraitRef = useRef<HTMLDivElement>(null);
   const floatLayerRef = useRef<HTMLDivElement>(null);
   const reducedMotion = useReducedMotionPref();
+  const isDesktop = useMediaQuery('(min-width: 768px)');
+  const [webglReady] = useState<boolean>(() => isWebGLAvailable());
 
   useEffect(() => {
     if (!preloaderDone || !sectionRef.current || reducedMotion) return;
@@ -127,6 +132,15 @@ export function Hero({ preloaderDone }: HeroProps) {
       onMouseMove={handleMouseMove}
       className="relative min-h-screen bg-white pt-28 sm:pt-32 pb-8 flex flex-col justify-between overflow-hidden"
     >
+      {/* Interactive 3D shapes framing the headline (desktop, lazy-loaded) */}
+      {webglReady && isDesktop && preloaderDone && (
+        <div aria-hidden="true" data-hero-3d className="pointer-events-none absolute inset-0 z-0">
+          <Suspense fallback={null}>
+            <Hero3DScene reducedMotion={reducedMotion} />
+          </Suspense>
+        </div>
+      )}
+
       {/* Subtle Cursor-Responsive Code Fragments Layer */}
       <div
         ref={floatLayerRef}

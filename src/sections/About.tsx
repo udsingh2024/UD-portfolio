@@ -129,7 +129,7 @@ export function About() {
             >
               integrate
             </span>{' '}
-            AI &amp; ML models,
+            payments &amp; real-time features,
             <br className="hidden sm:block" /> and{' '}
             <span
               data-inline-pill

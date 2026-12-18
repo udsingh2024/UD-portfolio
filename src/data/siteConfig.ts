@@ -18,7 +18,7 @@ export const siteConfig = {
   owner: {
     name: 'Uday Singh',
     shortName: 'Uday',
-    roleLine: 'Full Stack Developer · Creative Engineer · Problem Solver',
+    roleLine: 'Full Stack Developer (MERN) · Software Engineer',
     degree: 'B.Tech Computer Science Engineering',
     institution: 'MIT Moradabad',
     university: 'Dr. A.P.J. Abdul Kalam Technical University',
@@ -29,7 +29,7 @@ export const siteConfig = {
     lineOne: 'I build products,',
     lineTwo: 'solve problems & ship code.',
     subtitle:
-      'Computer Science Engineering student at MIT Moradabad (2023–2027) — crafting full-stack MERN apps & applied AI.',
+      'Final-year B.Tech CSE student and MERN full-stack developer with two live products. Available from January 2027.',
     handwrittenNote: "Uday Singh, if we're being formal",
     speechBubble: "Hi, I'm UD",
   },
@@ -37,15 +37,15 @@ export const siteConfig = {
     eyebrow: "That's me.",
     heading: "Here's how I work.",
     bio: [
-      "I'm Uday, a Computer Science Engineering student at MIT Moradabad (2023–2027). I turn real-world ideas into working software through full-stack MERN architecture, clean REST APIs, and applied machine learning.",
-      'From leading college tech operations at Hi-Tech 2026 to shipping multi-role platforms and competing in 3 national hackathons, I focus on engineering clarity and thoughtful user experience.',
+      "I'm Uday, a Computer Science Engineering student at MIT Moradabad (2023–2027). I turn real-world ideas into working software with the MERN stack and TypeScript: role-based apps, clean REST APIs, payments, real-time features, tests and CI/CD.",
+      'I won 1st place at Ideathon 2026, competed in 3 national-level hackathons, built ShopSphere during my IBM SkillsBuild internship, and coordinated tech operations for Hi-Tech 2026.',
     ],
   },
   contact: {
     eyebrow: "LET'S BUILD SOMETHING MEANINGFUL.",
     headline: "HAVE AN IDEA? LET'S MAKE IT REAL.",
     personalMessage:
-      'Open to software engineering internships, full-stack product collaborations, and thoughtful engineering conversations.',
+      'Open to Software Engineer and Full Stack Developer roles and internships, available from January 2027.',
     email: 'udccnt@gmail.com',
     phone: '+91 8868081000',
     phoneHref: 'tel:+918868081000',
@@ -56,7 +56,7 @@ export const siteConfig = {
     fileName: 'Uday-Resume.pdf',
   },
   footer: {
-    headline: 'Based in India. Building for web, AI & full-stack teams.',
+    headline: 'Based in Moradabad, India. Building full-stack web products.',
     closingStatement: 'Designed & coded with intention by Uday Singh.',
   },
   navigation: [
@@ -77,8 +77,8 @@ export const siteConfig = {
     {
       id: 'linkedin',
       label: 'LinkedIn',
-      handle: 'uday-singh-440ba5394',
-      url: 'https://www.linkedin.com/in/uday-singh-440ba5394/',
+      handle: 'uday-singh-dev',
+      url: 'https://www.linkedin.com/in/uday-singh-dev/',
     },
     {
       id: 'leetcode',

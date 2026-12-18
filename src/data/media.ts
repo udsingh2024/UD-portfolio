@@ -1,5 +1,6 @@
 import udayHeroPortrait from '../assets/portraits/uday-hero.jpg';
 import udayAboutPortrait from '../assets/portraits/uday-about.jpg';
+import xpertAdviceHubHome from '../assets/projects/xpertadvicehub-home.webp';
 
 export interface PortraitAsset {
   src: string | null;
@@ -49,7 +50,8 @@ export const mediaRegistry = {
    * Keep null until real project screenshots are placed in src/assets/projects/.
    */
   projectScreenshots: {
-    xpertadvicehub: null as string | null,
+    xpertadvicehub: xpertAdviceHubHome as string | null,
+    shopsphere: null as string | null,
     ecointellect: null as string | null,
     'virtual-assistant': null as string | null,
     'animated-portfolio': null as string | null,

@@ -81,14 +81,14 @@ const STEPS: ProcessStep[] = [
     id: 'build-api',
     label: 'Build API',
     icon: Code2,
-    windowTitle: 'Express.js — REST & NLP services',
-    windowBadge: '20+ endpoints',
+    windowTitle: 'Express.js — REST & real-time services',
+    windowBadge: 'JWT + RBAC',
     headline: 'Clean contracts & predictable routes',
     detail:
-      'Build modular Express.js REST endpoints, Socket.io real-time events, and Python ML / Node.js NLP bridges.',
+      'Build modular Express.js REST endpoints, JWT role-based access, Socket.IO real-time events and Razorpay payment flows.',
     rows: [
-      { label: 'XpertAdviceHub', value: '20+ Express endpoints · <200ms avg (reported)' },
-      { label: 'EcoIntellect Bridge', value: 'Node.js REST → Python ML classifier' },
+      { label: 'XpertAdviceHub', value: 'Role-protected routes · Razorpay escrow' },
+      { label: 'ShopSphere', value: 'Socket.IO cart sync · HMAC-verified checkout' },
       { label: 'Spotify Backend Clone', value: 'Auth · Song upload · Playlist CRUD', accent: '#2557FF' },
     ],
     notes: [
@@ -143,10 +143,10 @@ const STEPS: ProcessStep[] = [
     windowBadge: 'Tested',
     headline: 'Validate accuracy, speed & usability',
     detail:
-      'Test endpoints, measure real outputs, and iterate—from EcoIntellect’s ~85% ML accuracy to Ideathon 2026 1st place.',
+      'Test with Vitest, Supertest and Playwright, containerize with Docker, automate CI with GitHub Actions and deploy.',
     rows: [
-      { label: 'EcoIntellect ML', value: '~85% image classification accuracy (reported)' },
-      { label: 'XpertAdviceHub API', value: 'Sub-200ms average response time (reported)' },
+      { label: 'ShopSphere Tests', value: 'Vitest · Supertest · Playwright in CI' },
+      { label: 'Live Products', value: 'XpertAdviceHub & ShopSphere on Vercel' },
       { label: 'Prior Portfolio', value: '90+ Lighthouse via lazy loading & splitting', accent: '#2557FF' },
     ],
     notes: [
@@ -184,14 +184,14 @@ const PRINCIPLES = [
   {
     num: '03',
     title: 'Ship full-stack',
-    body: 'Connect React UIs, Express REST routes, and Python ML services end-to-end instead of stopping at static mocks.',
-    pill: 'MERN + AI',
+    body: 'Connect React UIs, Express REST routes, payments and real-time events end-to-end instead of stopping at static mocks.',
+    pill: 'MERN + TS',
     pillBg: 'bg-[#FF3B9A] text-white',
   },
   {
     num: '04',
     title: 'Measure & refine',
-    body: 'Verify response times, model accuracy, bundle splitting, and responsive polish before calling any build complete.',
+    body: 'Verify with automated tests, CI checks, bundle splitting and responsive polish before calling any build complete.',
     pill: 'Verified',
     pillBg: 'bg-[#9CEE2E] text-[#111111]',
   },

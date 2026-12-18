@@ -26,7 +26,7 @@ export const skillCategories: SkillCategory[] = [
     label: 'Programming',
     accent: '#1F4BFF',
     accentInk: '#FFFFFF',
-    description: 'Core languages for full-stack logic, data structures, and ML workflows.',
+    description: 'Core languages for full-stack logic, data structures and problem-solving.',
     skills: [
       {
         name: 'JavaScript',
@@ -39,7 +39,7 @@ export const skillCategories: SkillCategory[] = [
       },
       {
         name: 'Python',
-        summary: 'Applied in machine learning classification pipelines (EcoIntellect) and exploratory data analysis.',
+        summary: 'Used for scripting, exploratory data analysis (NASSCOM EDA Gold) and the EcoIntellect hackathon backend.',
       },
       {
         name: 'C',
@@ -47,8 +47,11 @@ export const skillCategories: SkillCategory[] = [
       },
       {
         name: 'TypeScript',
-        badge: 'Learning',
-        summary: 'Actively adopting strict static typing for scalable React and Vite architectures.',
+        summary: 'Typed React 19 and Express code in ShopSphere and this portfolio.',
+      },
+      {
+        name: 'SQL',
+        summary: 'Relational queries, joins and schema design with MySQL.',
       },
     ],
   },
@@ -61,11 +64,15 @@ export const skillCategories: SkillCategory[] = [
     skills: [
       {
         name: 'React.js',
-        summary: 'Component-driven UI engineering across XpertAdviceHub, EcoIntellect, and this portfolio.',
+        summary: 'Component-driven UI across XpertAdviceHub, ShopSphere, EcoIntellect and this portfolio.',
       },
       {
         name: 'Next.js',
-        summary: 'React framework for routing, structured page composition, and modern web delivery.',
+        summary: 'React framework for routing and page composition, used in the YouTube Clone.',
+      },
+      {
+        name: 'shadcn/ui',
+        summary: 'Accessible component primitives used with Tailwind CSS in Next.js builds.',
       },
       {
         name: 'HTML5',
@@ -94,27 +101,31 @@ export const skillCategories: SkillCategory[] = [
     label: 'Backend',
     accent: '#7C5CFF',
     accentInk: '#FFFFFF',
-    description: 'API design, authentication, and real-time server communication.',
+    description: 'API design, authentication, payments and real-time server communication.',
     skills: [
       {
         name: 'Node.js',
-        summary: 'Event-driven runtime powering REST backends, NLP command layers, and ML service bridges.',
+        summary: 'Event-driven runtime powering the REST and real-time backends of every project here.',
       },
       {
         name: 'Express.js',
-        summary: 'Modular middleware, protected role routes, and 20+ structured REST endpoints in XpertAdviceHub.',
+        summary: 'Modular middleware and role-protected REST routes in XpertAdviceHub and ShopSphere.',
       },
       {
         name: 'REST APIs',
         summary: 'Clean resource contracts, status semantics, and query-optimized endpoint design.',
       },
       {
-        name: 'JWT',
-        summary: 'Stateless token authentication and multi-role access enforcement (Customer, Expert, Admin, Super Admin).',
+        name: 'JWT + RBAC',
+        summary: 'Token authentication and role-based access control for Customer, Expert, Admin and Super Admin.',
       },
       {
-        name: 'Socket.io',
-        summary: 'Real-time bidirectional communication integrated into full-stack marketplace workflows.',
+        name: 'Razorpay',
+        summary: 'Checkout with HMAC signature validation (ShopSphere) and milestone-based escrow (XpertAdviceHub).',
+      },
+      {
+        name: 'Socket.IO',
+        summary: 'Real-time chat in XpertAdviceHub and live cart and stock sync in ShopSphere.',
       },
     ],
   },
@@ -135,7 +146,7 @@ export const skillCategories: SkillCategory[] = [
       },
       {
         name: 'Redis',
-        summary: 'In-memory caching layer integrated in XpertAdviceHub to keep response times fast.',
+        summary: 'Used with Socket.IO for real-time chat in XpertAdviceHub.',
       },
       {
         name: 'MySQL',
@@ -149,10 +160,10 @@ export const skillCategories: SkillCategory[] = [
   },
   {
     id: 'tools',
-    label: 'Tools',
+    label: 'DevOps & Tools',
     accent: '#FF4D8D',
     accentInk: '#FFFFFF',
-    description: 'Version control, containers, API inspection, and developer IDEs.',
+    description: 'Version control, testing, containers, CI/CD and deployment.',
     skills: [
       {
         name: 'Git',
@@ -163,12 +174,24 @@ export const skillCategories: SkillCategory[] = [
         summary: 'Repository hosting, pull request workflows, and project collaboration.',
       },
       {
+        name: 'GitHub Actions',
+        summary: 'CI pipelines that build and test on every push.',
+      },
+      {
         name: 'Docker',
         summary: 'Containerizing services for consistent local and deployment environments.',
       },
       {
+        name: 'Vitest · Supertest · Playwright',
+        summary: 'Unit, API and end-to-end tests, as used in ShopSphere.',
+      },
+      {
+        name: 'Vercel',
+        summary: 'Deployment for XpertAdviceHub, ShopSphere and this portfolio.',
+      },
+      {
         name: 'VS Code',
-        summary: 'Primary editor for TypeScript, React, Node.js, and Python workflows.',
+        summary: 'Primary editor for TypeScript, React and Node.js work.',
       },
       {
         name: 'IntelliJ IDEA',
